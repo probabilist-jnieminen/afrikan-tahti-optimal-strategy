@@ -117,7 +117,7 @@ Decisions agreed so far. This file feeds `docs/design.md`, which will be written
 
 - **Baselines and search:** exactly which baselines, and whether to include an expectimax or MCTS player.
 - **Exact methods:** the return-trip dynamic program, and reduced boards.
-- **RL:** algorithm, library or own implementation, observation encoding, reward, self-play setup.
+- **RL:** algorithm, library or own implementation, observation encoding, reward, self-play setup. The agreed formulation of the game as an RL problem (agents, state and observation, actions and mask, reward, episode end, chance events) goes into `design.md` and the report, not into a separate file.
 - **Experiments:** design and statistics (duplicate games, confidence intervals, skill measure).
 - **Report:** toolchain and figures.
 - **Repo setup:** CI, licence.
