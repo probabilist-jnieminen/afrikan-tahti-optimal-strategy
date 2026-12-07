@@ -42,7 +42,7 @@ The transcription was checked edge by edge against the board in Daniel Suni's an
 
 ## Related work
 
-- P. Etzell, *On the gameplay of Afrikan tähti*, Master's thesis, Aalto University, 2025. It uses expectiminimax search against simple strategies and proves that a central decision problem of the game is NP-hard.
+- P. Etzell, [*On the gameplay of Afrikan tähti*](https://aaltodoc.aalto.fi/items/a15b68a3-c4fb-4e53-af0f-7f20e3a2ebc8), Master's thesis, Aalto University, 2025. It uses expectiminimax search against simple strategies and proves that a central decision problem of the game is NP-hard.
 
 ## Disclaimer
 

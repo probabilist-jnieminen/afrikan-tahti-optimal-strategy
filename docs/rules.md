@@ -1,6 +1,6 @@
 # Afrikan tähti: rules as implemented
 
-Based on the official rules with the 2005 sea-travel amendment (`docs/context/afrikan-tahti-rules.pdf`), plus the interpretations our family plays with. Where the official text is silent or ambiguous, this file is authoritative.
+Based on the official rules with the 2005 sea-travel amendment (as printed in the Peliko rulebook), plus the interpretations our family plays with. Where the official text is silent or ambiguous, this file is authoritative.
 
 ## Components
 

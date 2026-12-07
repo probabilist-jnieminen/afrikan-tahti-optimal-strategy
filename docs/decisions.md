@@ -23,7 +23,7 @@ Decisions agreed so far. This file feeds `docs/design.md`, which will be written
   - `dots` is the number of dots strictly between the endpoints.
   - `mode` is `land`, `sea` or `air`; air edges have no dots.
   - `kind` is `start`, `red`, `junction` or `dot`; `dot` is used only for the Sahara trap.
-  - `x,y` are pixel coordinates in `docs/context/afrikan-tahti-board.jxl` (376×512, origin at top-left, y pointing down).
+  - `x,y` are pixel coordinates in a 376×512 image of the board (origin at top-left, y pointing down). The image is kept locally only, not in the repo.
 - **Checks:**
   - Verified edge-for-edge against tjrantal/AfrikanTahti (GPL-3.0). Credit this source.
   - Expected totals: 2 start cities, 30 red circles, 111 land locations, 77 sea locations, 220 locations in total.
