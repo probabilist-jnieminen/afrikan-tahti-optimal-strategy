@@ -2,6 +2,8 @@
 
 *Afrikan tähti* (The Star of Africa, 1951) is a classic Finnish board game. Players travel around Africa by land, sea and air, opening hidden disks to find the African Star and bring it back to Tangier or Cairo. The game is famously luck-driven. This project asks how much good strategy can still change the outcome.
 
+More about the game: [Peliko product page](https://www.peliko.com/products/afrikan-tahti) · [Wikipedia](https://en.wikipedia.org/wiki/Afrikan_t%C3%A4hti)
+
 ## Research questions
 
 1. **Single player:** what strategy finds the Star and brings it home in the fewest turns?
